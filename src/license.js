@@ -7,7 +7,7 @@
  *   built-in pure-JS Ed25519 verifier so standalone builds work 100% offline.
  */
 
-export const STORE_URL = 'https://qingzhou-tools.moyushe.workers.dev/buy?sku=OFF';
+export const STORE_URL = 'https://jungal.live/buy?sku=OFF';
 export const PRODUCT_SKU = 'OFF';
 export const FREE_BATCH_LIMIT = 3;
 export const PUBLIC_KEY_HEX = '7b146193768cb52fc54336fdd2398f703710e4d1e87b7a1e2f2bf6344cfad5d9';

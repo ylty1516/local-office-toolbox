@@ -4,10 +4,10 @@
 
 > **100% Local & Offline · Zero Server Uploads · Privacy-First PDF + Excel Batch Processing Toolkit**
 
-[中文文档 (README.md)](README.md) · [Get Pro Offline Edition (Windows Standalone .exe)](https://qingzhou-tools.moyushe.workers.dev/buy?sku=OFF)
+[中文文档 (README.md)](README.md) · [Get Pro Offline Edition (Windows Standalone .exe)](https://jungal.live/buy?sku=OFF)
 
 
-🌐 **Live Zero-Upload Browser Demo (No Login Required)**: **[https://qingzhou-tools.moyushe.workers.dev/office/?lang=en](https://qingzhou-tools.moyushe.workers.dev/office/?lang=en)**
+🌐 **Live Zero-Upload Browser Demo (No Login Required)**: **[https://jungal.live/office/?lang=en](https://jungal.live/office/?lang=en)**
 
 ![LocalBox Studio English UI](assets/ui-en-mode.png)
 
@@ -44,7 +44,7 @@ Tested locally on Windows 11 (Python 3.12 + Node.js 24, 0 bytes network upload):
 
 The core engine and web app are **MIT open-source**. For non-technical office users and teams who want zero setup, unlimited batch processing, full multi-file ZIP exports, a pre-packaged **Windows standalone `.exe`** (built for 100+ workbooks & large PDFs), and a single-file offline Web Pro build:
 
-👉 **[Get Local Office Toolbox Pro Offline Edition](https://qingzhou-tools.moyushe.workers.dev/buy?sku=OFF)**
+👉 **[Get Local Office Toolbox Pro Offline Edition](https://jungal.live/buy?sku=OFF)**
 
 ---
 
@@ -67,10 +67,10 @@ MIT License — see [LICENSE](LICENSE).
 
 ## ⛵ QingZhou Studio Offline Productivity Suite / 轻舟效率工坊开源矩阵
 
-Explore all 3 privacy-first, zero-upload tools at **[https://qingzhou-tools.moyushe.workers.dev](https://qingzhou-tools.moyushe.workers.dev)** — or grab the **[All-Access 3-in-1 Offline Lifetime Bundle ($29)](https://qingzhou-tools.moyushe.workers.dev/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
+Explore all 3 privacy-first, zero-upload tools at **[https://jungal.live](https://jungal.live)** — or grab the **[All-Access 3-in-1 Offline Lifetime Bundle ($29)](https://jungal.live/buy?sku=ALL)** (includes all 3 Windows offline `.exe` editions + 1 universal Ed25519 Pro key).
 
 | Tool | What It Solves Locally | Free Online Demo | Open-Source Repo |
 | :--- | :--- | :---: | :---: |
-| 🎉 **StarAura 3D Raffle / 星耀年会 3D** | Offline 60fps 3D Big-Screen Party & Event Lucky Draw (Excel Import/Export, Zero Wi-Fi) | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/lottery/) | [GitHub](https://github.com/ylty1516/xingyao-lottery-3d) |
-| 🧾 **PiaoHuiTong / 票汇通** | 100% Local Chinese e-Invoice (PDF / OFD / XML) Batch Parser to Excel + Duplicate Check + A4 Print | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/invoice/) | [GitHub](https://github.com/ylty1516/piaohuitong-invoice-excel) |
-| 🧰 **LocalBox Studio / 极速离线办公箱** *(this repo)* | 100% Local Zero-Upload PDF (Merge/Split/Watermark/Compress) & Excel (Merge/Split/2-Table Diff) | [Live Demo](https://qingzhou-tools.moyushe.workers.dev/office/) | [GitHub](https://github.com/ylty1516/local-office-toolbox) |
+| 🎉 **StarAura 3D Raffle / 星耀年会 3D** | Offline 60fps 3D Big-Screen Party & Event Lucky Draw (Excel Import/Export, Zero Wi-Fi) | [Live Demo](https://jungal.live/lottery/) | [GitHub](https://github.com/ylty1516/xingyao-lottery-3d) |
+| 🧾 **PiaoHuiTong / 票汇通** | 100% Local Chinese e-Invoice (PDF / OFD / XML) Batch Parser to Excel + Duplicate Check + A4 Print | [Live Demo](https://jungal.live/invoice/) | [GitHub](https://github.com/ylty1516/piaohuitong-invoice-excel) |
+| 🧰 **LocalBox Studio / 极速离线办公箱** *(this repo)* | 100% Local Zero-Upload PDF (Merge/Split/Watermark/Compress) & Excel (Merge/Split/2-Table Diff) | [Live Demo](https://jungal.live/office/) | [GitHub](https://github.com/ylty1516/local-office-toolbox) |
